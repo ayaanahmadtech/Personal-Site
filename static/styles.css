@@ -617,3 +617,83 @@ a:focus-visible {
         height: 45px;
     }
 }
+
+/* Viewport responsive layout */
+
+:root {
+    --stage-height: clamp(
+        280px,
+        calc(100dvh - 145px),
+        670px
+    );
+
+    --device-height: calc(var(--stage-height) - 65px);
+}
+
+body {
+    min-height: 100dvh;
+}
+
+main {
+    min-height: 0;
+    padding: 16px 0 8px;
+}
+
+.navigation {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+}
+
+.carousel {
+    flex-shrink: 0;
+}
+
+.slide {
+    height: var(--stage-height);
+    padding-bottom: 65px;
+}
+
+/* Responsive device heights */
+
+.phone {
+    height: min(570px, var(--device-height));
+}
+
+.laptop {
+    height: min(490px, var(--device-height));
+}
+
+.desktop {
+    height: min(480px, var(--device-height));
+}
+
+.tablet {
+    height: min(590px, var(--device-height));
+}
+
+.screen {
+    overflow-y: auto;
+}
+
+footer {
+    padding: 12px 15px;
+}
+
+/* Compact layout for shorter screens */
+
+@media (max-height: 750px) {
+
+    .phone .screen {
+        padding-top: 50px;
+    }
+
+    .laptop .screen,
+    .desktop .screen,
+    .tablet .screen {
+        padding-top: 25px;
+    }
+
+    .navigation button {
+        padding: 8px 0;
+    }
+}
