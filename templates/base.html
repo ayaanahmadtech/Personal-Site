@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayaan Ahmad | Portfolio</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+
+    <main>
+
+        <nav class="navigation">
+            <button class="active" onclick="showPage(0)">Home</button>
+            <button onclick="showPage(1)">Experience</button>
+            <button onclick="showPage(2)">Projects</button>
+            <button onclick="showPage(3)">Certifications</button>
+        </nav>
+
+        <div class="carousel" id="carousel">
+
+            <!-- Home -->
+
+            <div class="slide">
+
+                <div class="device phone">
+
+                    <div class="screen">
+
+                        <p class="eyebrow">Hello, I'm</p>
+
+                        <h1>Ayaan<br>Ahmad<span>!</span></h1>
+
+                        <h2 class="role">Platform Engineer</h2>
+
+                        <p>
+                            I'm a DevOps Engineer
+                            working in telecommunications! I have
+                            experience with cloud,
+                            observability and automation.
+                        </p>
+
+                        <p class="muted">
+                            Manchester, United Kingdom
+                        </p>
+
+                        <a href="https://github.com/ayaanahmadtech"
+                           target="_blank" rel="noopener">
+                            GitHub &nearr;
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ayaanahmad1/"
+                           target="_blank" rel="noopener">
+                            LinkedIn &nearr;
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Experience -->
+
+            <div class="slide">
+
+                <div class="device laptop">
+
+                    <div class="screen">
+
+                        <h1>Experience<span>.</span></h1>
+
+                        <div class="employment">
+
+                            <div>
+                                <h2>Gamma Communications</h2>
+                                <p>DevOps Engineer</p>
+                            </div>
+
+                            <p class="muted">Sep 2025 – Present</p>
+
+                        </div>
+
+                        <hr>
+
+                        <h3>Selected work</h3>
+
+                        <div class="experience-list">
+
+                            <article>
+                                <h4>Internal Developer Platform</h4>
+
+                                <p>
+                                    Development and operation of an
+                                    enterprise self-service and
+                                    automation platform. Currently
+                                    supports over 20,000 automations
+                                    a year, from role access to servers!
+                                </p>
+                            </article>
+
+                            <article>
+                                <h4>Observability Modernisation</h4>
+
+                                <p>
+                                    Led the migration of enterprise
+                                    monitoring infrastructure from EC2
+                                    to AWS ECS, leveraging Multi-AZ
+                                    deployment and saving approximately
+                                    £70,000 in licence fees per year.
+                                </p>
+                            </article>
+
+                            <article>
+                                <h4>Change Management</h4>
+
+                                <p>
+                                    Created and maintain an internal
+                                    change management system with automated
+                                    workflows, supporting over 15,000
+                                    change controls per year.
+                                </p>
+                            </article>
+
+                            <article>
+                                <h4>Monitoring Coverage Auditor</h4>
+
+                                <p>
+                                    Developing an automated solution
+                                    to identify monitoring gaps.
+                                </p>
+                            </article>
+
+                            <article>
+                                <h4>Identity &amp; Access Automation</h4>
+
+                                <p>
+                                    Automation of enterprise
+                                    access and provisioning workflows,
+                                    reducing wait times for LDAP access.
+                                </p>
+                            </article>
+
+                        </div>
+
+                        <hr>
+
+                        <!-- Technologies -->
+
+                        <h3>Technologies</h3>
+
+                        <div class="technologies">
+
+                            {% for name, icon in [
+                                ("AWS", "aws"),
+                                ("Terraform", "terraform"),
+                                ("Ansible", "ansible"),
+                                ("Python", "python"),
+                                ("Linux", "linux"),
+                                ("Docker", "docker"),
+                                ("GitLab", "gitlab"),
+                                ("Prometheus", "prometheus"),
+                                ("Grafana", "grafana"),
+                                ("PostgreSQL", "postgres")
+                            ] %}
+
+                                <div class="technology">
+
+                                    <img
+                                        src="https://skillicons.dev/icons?i={{ icon }}"
+                                        alt="{{ name }}"
+                                        loading="lazy">
+
+                                    <span>{{ name }}</span>
+
+                                </div>
+
+                            {% endfor %}
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Projects -->
+
+            <div class="slide">
+
+                <div class="device desktop">
+
+                    <div class="screen">
+
+                        <h1>Projects<span>.</span></h1>
+
+                        <p class="muted">
+                            A collection of my personal engineering projects.
+                        </p>
+
+                        <hr>
+
+                        <p>
+                            Personal projects will be published here
+                            as they are completed.
+                        </p>
+
+                        <a href="https://github.com/ayaanahmadtech"
+                           target="_blank" rel="noopener">
+                            Explore my GitHub &nearr;
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Certifications -->
+
+            <div class="slide">
+
+                <div class="device tablet">
+
+                    <div class="screen">
+
+                        <h1>Certifications<span>.</span></h1>
+
+                        <div class="certifications">
+
+                            <!-- AWS -->
+
+                            <article class="certification">
+
+                                <img
+                                    src="/static/images/aws-ccp.png"
+                                    alt="AWS Cloud Practitioner badge">
+
+                                <div>
+
+                                    <h3>
+                                        AWS Certified Cloud Practitioner
+                                    </h3>
+
+                                    <a href="https://www.credly.com/badges/3f75c879-89a1-4b28-a7d6-397f5d12ade0/linked_in_profile"
+                                       target="_blank" rel="noopener">
+                                        View credential &nearr;
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <hr>
+
+                            <!-- Microsoft -->
+
+                            <article class="certification">
+
+                                <img
+                                    src="/static/images/microsoft-sc900.png"
+                                    alt="Microsoft SC-900 badge">
+
+                                <div>
+
+                                    <h3>
+                                        Microsoft Certified: Security,
+                                        Compliance, and Identity Fundamentals
+                                        (SC-900)
+                                    </h3>
+
+                                    <a href="https://learn.microsoft.com/en-gb/users/ayaan-6802/credentials/af0317d5c4ec336"
+                                       target="_blank" rel="noopener">
+                                        View credential &nearr;
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <hr>
+
+                            <!-- BigPanda -->
+
+                            <article class="certification">
+
+                                <img
+                                    src="/static/images/bigpanda-operator.png"
+                                    alt="BigPanda Certified Operator badge">
+
+                                <div>
+
+                                    <h3>
+                                        BigPanda Certified Operator
+                                    </h3>
+
+                                    <a href="https://university.bigpanda.io/certificate/HN100Cfdvg"
+                                       target="_blank" rel="noopener">
+                                        View credential &nearr;
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="navigation-hint">
+            Swipe or scroll horizontally to explore
+        </p>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Ayaan Ahmad
+    </footer>
+
+    <script>
+
+        const carousel = document.getElementById("carousel");
+        const slides = document.querySelectorAll(".slide");
+        const buttons = document.querySelectorAll(".navigation button");
+
+        let currentPage = 0;
+
+        function showPage(index) {
+
+            currentPage = (index + slides.length) % slides.length;
+
+            const slide = slides[currentPage];
+
+            const position =
+                slide.offsetLeft -
+                carousel.clientWidth / 2 +
+                slide.offsetWidth / 2;
+
+            carousel.scrollTo({
+                left: position,
+                behavior: window.matchMedia(
+                    "(prefers-reduced-motion: reduce)"
+                ).matches ? "auto" : "smooth"
+            });
+
+        }
+
+        function updateNavigation() {
+
+            const centre =
+                carousel.scrollLeft + carousel.clientWidth / 2;
+
+            let closest = 0;
+            let minimumDistance = Infinity;
+
+            slides.forEach((slide, index) => {
+
+                const slideCentre =
+                    slide.offsetLeft + slide.offsetWidth / 2;
+
+                const distance = Math.abs(centre - slideCentre);
+
+                if (distance < minimumDistance) {
+                    minimumDistance = distance;
+                    closest = index;
+                }
+
+            });
+
+            currentPage = closest;
+
+            buttons.forEach((button, index) => {
+                button.classList.toggle("active", index === closest);
+                button.setAttribute("aria-pressed", index === closest);
+            });
+
+            slides.forEach((slide, index) => {
+                slide.classList.toggle("active", index === closest);
+            });
+
+        }
+
+        carousel.addEventListener("scroll", updateNavigation);
+
+        // Keyboard navigation
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "ArrowRight") {
+                showPage(currentPage + 1);
+            }
+
+            if (event.key === "ArrowLeft") {
+                showPage(currentPage - 1);
+            }
+
+        });
+
+        // Desktop mouse dragging
+
+        let dragging = false;
+        let startX;
+        let startScroll;
+
+        carousel.addEventListener("pointerdown", event => {
+
+            if (event.pointerType !== "mouse") return;
+            if (event.button !== 0) return;
+            if (event.target.closest(".screen")) return;
+
+            dragging = true;
+            startX = event.clientX;
+            startScroll = carousel.scrollLeft;
+
+            carousel.classList.add("dragging");
+            carousel.setPointerCapture(event.pointerId);
+
+        });
+
+        carousel.addEventListener("pointermove", event => {
+
+            if (!dragging) return;
+
+            carousel.scrollLeft =
+                startScroll - (event.clientX - startX);
+
+        });
+
+        function stopDragging() {
+
+            if (!dragging) return;
+
+            dragging = false;
+            carousel.classList.remove("dragging");
+
+            updateNavigation();
+            showPage(currentPage);
+
+        }
+
+        carousel.addEventListener("pointerup", stopDragging);
+        carousel.addEventListener("pointercancel", stopDragging);
+
+        updateNavigation();
+
+    </script>
+
+</body>
+</html>
