@@ -999,3 +999,31 @@ body {
         height: 32px;
     }
 }
+
+.employment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.employer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.company-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.employer h2 {
+    margin: 0 0 4px;
+}
+
+.employer p {
+    margin: 0;
+}
