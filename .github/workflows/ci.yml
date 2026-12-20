@@ -1,0 +1,45 @@
+name: Portfolio CI
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate Python syntax
+        run: python -m compileall main.py build.py
+
+      - name: Build static website
+        run: python build.py
+
+      - name: Validate build artefacts
+        run: |
+          test -s dist/index.html
+          test -s dist/static/styles.css
+          test -s dist/static/images/aws-ccp.png
+          test -s dist/static/images/microsoft-sc900.png
+          test -s dist/static/images/bigpanda-operator.png
