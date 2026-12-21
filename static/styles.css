@@ -1027,3 +1027,28 @@ body {
 .employer p {
     margin: 0;
 }
+
+.contact-section {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-section h4 {
+    margin-bottom: 10px;
+}
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-links a {
+    color: #91aaff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
