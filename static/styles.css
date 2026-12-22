@@ -1052,3 +1052,75 @@ body {
 .contact-links a:hover {
     text-decoration: underline;
 }
+
+/* Experience — editorial impact layout */
+.laptop .screen {
+    container-type: inline-size;
+    background: #10131b;
+    padding: 26px 30px;
+}
+.laptop .screen > h1 { margin-bottom: 18px; }
+.laptop .employment h2 { font-size: 16px; }
+.laptop .employment p { font-size: 12px; }
+.laptop .employment + hr { margin: 16px 0; }
+.experience-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 24%) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+.impact-metrics {
+    border-right: 1px solid #ffffff12;
+    padding-right: 20px;
+}
+.impact-metric { padding: 12px 0; }
+.impact-metric:first-child { padding-top: 0; }
+.impact-metric + .impact-metric { border-top: 1px solid #ffffff12; }
+.impact-metric strong {
+    display: block;
+    font-size: clamp(20px, 3.8cqi, 28px);
+    font-weight: 600;
+    letter-spacing: -1px;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+.impact-metric strong.impact-qualitative { font-size: 19px; letter-spacing: -.4px; }
+.impact-metric span {
+    display: block;
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.45;
+}
+.selected-work { min-width: 0; }
+.selected-work h3 {
+    margin: 0 0 5px;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.selected-work .experience-list { display: block; }
+.selected-work article {
+    display: grid;
+    grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ffffff12;
+}
+.selected-work article:last-child { border-bottom: 0; }
+.selected-work article h4 { font-size: 12px; line-height: 1.45; margin: 0; }
+.selected-work .experience-list article p { font-size: 11px; line-height: 1.5; }
+@container (max-width: 580px) {
+    .experience-layout { grid-template-columns: 1fr; gap: 20px; }
+    .impact-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; border-right: 0; padding: 0 0 12px; border-bottom: 1px solid #ffffff12; }
+    .impact-metric, .impact-metric:first-child { padding: 6px 0; }
+    .impact-metric + .impact-metric { border-top: 0; }
+    .selected-work article { grid-template-columns: 1fr; gap: 5px; }
+    .selected-work article h4 { font-size: 14px; }
+    .selected-work .experience-list article p { font-size: 13px; }
+}
+@media (max-width: 600px) {
+    .laptop .screen { padding: 22px 18px; }
+}
