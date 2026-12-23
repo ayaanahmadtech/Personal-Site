@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="icon" type="image/png" href="/static/images/favicon.png">
     <meta charset="UTF-8">
@@ -55,14 +56,21 @@
                             <div class="contact-links">
 
                                 <a href="https://www.linkedin.com/in/ayaanahmad1/"
-                                   target="_blank" rel="noopener noreferrer">
+                                   target="_blank"
+                                   rel="noopener noreferrer">
                                     LinkedIn ↗
                                 </a>
 
-                                <a href="https://github.com/ayaanahmadtech" target="_blank" rel="noopener noreferrer">
+                                <a href="https://github.com/ayaanahmadtech"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
                                     GitHub ↗
                                 </a>
-                                <a href="mailto:2079aahmad@gmail.com">Email ↗</a>
+
+                                <a href="mailto:2079aahmad@gmail.com">
+                                    Email ↗
+                                </a>
+
                             </div>
 
                         </div>
@@ -72,6 +80,8 @@
                 </div>
 
             </div>
+
+
             <!-- Experience -->
 
             <div class="slide">
@@ -87,8 +97,8 @@
                             <div class="employer">
 
                                 <img src="/static/images/gamma.png"
-                                    class="company-logo"
-                                    alt="Gamma">
+                                     class="company-logo"
+                                     alt="Gamma">
 
                                 <div>
                                     <h2>Gamma Communications</h2>
@@ -97,10 +107,11 @@
 
                             </div>
 
-                            <p class="muted">Sep 2025 – Present</p>
+                            <p class="muted">
+                                Sep 2025 – Present
+                            </p>
 
                         </div>
-
 
                         <hr>
 
@@ -131,6 +142,7 @@
                                 </div>
 
                             </aside>
+
 
                             <!-- Selected work -->
 
@@ -212,7 +224,8 @@
                         </div>
 
                         <hr>
-                        
+
+
                         <!-- Technologies -->
 
                         <h3>Technologies</h3>
@@ -250,6 +263,7 @@
                     </div>
 
                 </div>
+
             </div>
 
 
@@ -269,114 +283,130 @@
                                 A collection of my personal engineering projects.
                             </p>
 
+
+                            <!-- Project preview -->
+
                             <button class="project-trigger"
+                                    type="button"
                                     id="surveillance-trigger"
                                     aria-expanded="false"
-                                    aria-controls="surveillance-project"
-                                    onclick="openProject()">
+                                    aria-controls="surveillance-project">
 
-                                <div>
-                                    <strong>Surveillance Observability</strong>
-                                    <span>CCTV, ML and MLOps</span>
+                                <div class="project-preview">
+
+                                    <h3>Surveillance Observability</h3>
+
+                                    <p class="project-tags">
+                                        MLOps · Monitoring · Grafana ·
+                                        Prometheus · Python · IoT
+                                    </p>
+
+                                    <p class="project-summary">
+                                        An intelligent parking monitoring
+                                        system using CCTV infrastructure
+                                        and machine learning.
+                                    </p>
+
                                 </div>
 
-                                <span class="project-arrow">&rsaquo;</span>
+                                <span class="project-arrow">
+                                    →
+                                </span>
 
                             </button>
 
                         </div>
 
+
                         <!-- Project details panel -->
 
                         <section class="project-details"
-                                id="surveillance-project"
-                                hidden>
+                                 id="surveillance-project"
+                                 hidden>
 
                             <div class="project-header">
 
                                 <h2>Surveillance Observability</h2>
 
-                                <button class="project-trigger"
-                                        id="surveillance-trigger"
-                                        aria-expanded="false"
-                                        aria-controls="surveillance-project">
-
-                                    <div class="project-preview">
-
-                                        <h3>Surveillance Observability</h3>
-
-                                        <p class="project-tags">
-                                            MLOps · Monitoring · Grafana · Prometheus · Python · IoT
-                                        </p>
-
-                                        <p class="project-summary">
-                                            An intelligent parking monitoring system using
-                                            CCTV infrastructure and machine learning.
-                                        </p>
-
-                                    </div>
-
-                                    <span class="project-arrow">→</span>
-
-                                </button>
+                                <button class="project-close"
+                                        type="button"
+                                        id="project-close"
+                                        aria-label="Close project details">
+                                    &times;
                                 </button>
 
                             </div>
 
                             <p class="project-description">
-                                A self-hosted MLOps platform that transforms existing
-                                CCTV infrastructure into an intelligent parking
-                                monitoring system. Using a custom-trained MobileNetV3
-                                model, it classifies vehicle occupancy in real time
-                                and exposes metrics through Prometheus and Grafana.
 
-                                The application is containerised with Docker and
-                                supported by automated CI/CD, health checks and
-                                rollback logic.
+                                A self-hosted MLOps platform that transforms
+                                existing CCTV infrastructure into an
+                                intelligent parking monitoring system.
+
+                                Using a custom-trained MobileNetV3 model,
+                                it classifies vehicle occupancy in real time
+                                and exposes metrics through Prometheus
+                                and Grafana.
+
+                                The application is containerised with Docker
+                                and supported by automated CI/CD, health
+                                checks and rollback logic.
+
                             </p>
+
+
+                            <!-- Project images -->
 
                             <div class="project-gallery">
 
                                 <a href="/static/images/grafana.png"
-                                target="_blank"
-                                rel="noopener">
+                                   target="_blank"
+                                   rel="noopener noreferrer">
 
                                     <img src="/static/images/grafana.png"
-                                        alt="Surveillance Observability Grafana dashboard">
+                                         alt="Surveillance Observability Grafana dashboard"
+                                         loading="lazy">
 
                                 </a>
 
                                 <a href="/static/images/architecture.png"
-                                target="_blank"
-                                rel="noopener">
+                                   target="_blank"
+                                   rel="noopener noreferrer">
 
                                     <img src="/static/images/architecture.png"
-                                        alt="Surveillance Observability architecture">
+                                         alt="Surveillance Observability architecture"
+                                         loading="lazy">
 
                                 </a>
 
                             </div>
+
+
+                            <!-- Technology stack -->
 
                             <div class="project-stack">
 
                                 <strong>Stack</strong>
 
                                 <span>
-                                    Python · PyTorch (MobileNetV3) · Docker ·
-                                    Prometheus · Grafana
+                                    Python · PyTorch (MobileNetV3) ·
+                                    Docker · Prometheus · Grafana
                                 </span>
 
                             </div>
 
+
+                            <!-- Project links -->
+
                             <div class="project-footer">
 
                                 <a class="project-github"
-                                href="https://github.com/ayaanahmadtech/surveillance-observability"
-                                target="_blank"
-                                rel="noopener">
+                                   href="https://github.com/ayaanahmadtech/surveillance-observability"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
 
                                     <img src="https://skillicons.dev/icons?i=github"
-                                        alt="">
+                                         alt="">
 
                                     View on GitHub &nearr;
 
@@ -424,8 +454,11 @@
                                     </h3>
 
                                     <a href="https://www.credly.com/badges/3f75c879-89a1-4b28-a7d6-397f5d12ade0/linked_in_profile"
-                                       target="_blank" rel="noopener">
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+
                                         View credential &nearr;
+
                                     </a>
 
                                 </div>
@@ -433,6 +466,7 @@
                             </article>
 
                             <hr>
+
 
                             <!-- Microsoft -->
 
@@ -451,8 +485,11 @@
                                     </h3>
 
                                     <a href="https://learn.microsoft.com/en-gb/users/ayaan-6802/credentials/af0317d5c4ec336"
-                                       target="_blank" rel="noopener">
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+
                                         View credential &nearr;
+
                                     </a>
 
                                 </div>
@@ -460,6 +497,7 @@
                             </article>
 
                             <hr>
+
 
                             <!-- BigPanda -->
 
@@ -476,8 +514,11 @@
                                     </h3>
 
                                     <a href="https://university.bigpanda.io/certificate/HN100Cfdvg"
-                                       target="_blank" rel="noopener">
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+
                                         View credential &nearr;
+
                                     </a>
 
                                 </div>
@@ -500,9 +541,11 @@
 
     </main>
 
+
     <footer>
         &copy; 2026 Ayaan Ahmad
     </footer>
+
 
     <script>
 
@@ -511,6 +554,9 @@
         const buttons = document.querySelectorAll(".navigation button");
 
         let currentPage = 0;
+
+
+        // Carousel navigation
 
         function showPage(index) {
 
@@ -531,6 +577,9 @@
             });
 
         }
+
+
+        // Update active navigation
 
         function updateNavigation() {
 
@@ -557,8 +606,14 @@
             currentPage = closest;
 
             buttons.forEach((button, index) => {
+
                 button.classList.toggle("active", index === closest);
-                button.setAttribute("aria-pressed", index === closest);
+
+                button.setAttribute(
+                    "aria-pressed",
+                    index === closest
+                );
+
             });
 
             slides.forEach((slide, index) => {
@@ -568,6 +623,7 @@
         }
 
         carousel.addEventListener("scroll", updateNavigation);
+
 
         // Keyboard navigation
 
@@ -583,6 +639,7 @@
 
         });
 
+
         // Desktop mouse dragging
 
         let dragging = false;
@@ -596,6 +653,7 @@
             if (event.target.closest(".screen")) return;
 
             dragging = true;
+
             startX = event.clientX;
             startScroll = carousel.scrollLeft;
 
@@ -618,6 +676,7 @@
             if (!dragging) return;
 
             dragging = false;
+
             carousel.classList.remove("dragging");
 
             updateNavigation();
@@ -628,25 +687,65 @@
         carousel.addEventListener("pointerup", stopDragging);
         carousel.addEventListener("pointercancel", stopDragging);
 
+
+        // Project details
+
+        const project = document.getElementById("surveillance-project");
+
+        const projectTrigger =
+            document.getElementById("surveillance-trigger");
+
+        const projectClose =
+            document.getElementById("project-close");
+
+
+        function openProject() {
+
+            project.hidden = false;
+
+            projectTrigger.setAttribute("aria-expanded", "true");
+
+        }
+
+
+        function closeProject() {
+
+            project.hidden = true;
+
+            projectTrigger.setAttribute("aria-expanded", "false");
+
+            projectTrigger.focus({ preventScroll: true });
+
+        }
+
+
+        projectTrigger.addEventListener("click", () => {
+
+            if (project.hidden) {
+                openProject();
+            } else {
+                closeProject();
+            }
+
+        });
+
+
+        projectClose.addEventListener("click", closeProject);
+
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape" && !project.hidden) {
+                closeProject();
+            }
+
+        });
+
+
         updateNavigation();
 
     </script>
-        
-    <script>
-        const project = document.getElementById("surveillance-project");
-        const trigger = document.getElementById("surveillance-trigger");
-        const close = document.getElementById("project-close");
-
-        trigger.addEventListener("click", () => {
-            project.hidden = false;
-            trigger.setAttribute("aria-expanded", "true");
-        });
-
-        close.addEventListener("click", () => {
-            project.hidden = true;
-            trigger.setAttribute("aria-expanded", "false");
-        });
-    </script>
 
 </body>
+
 </html>
