@@ -259,27 +259,125 @@
 
                 <div class="device desktop">
 
-                    <div class="screen">
+                    <div class="screen projects-screen">
 
-                        <h1>Projects<span>.</span></h1>
+                        <div class="projects-sidebar">
 
-                        <p class="muted">
-                            A collection of my personal engineering projects.
-                        </p>
+                            <h1>Projects<span>.</span></h1>
 
-                        <hr>
+                            <p class="muted">
+                                A collection of my personal engineering projects.
+                            </p>
 
-                        <p>
-                            Personal projects will be published here
-                            as they are completed.
-                        </p>
+                            <button class="project-trigger"
+                                    id="surveillance-trigger"
+                                    aria-expanded="false"
+                                    aria-controls="surveillance-project"
+                                    onclick="openProject()">
 
+                                <div>
+                                    <strong>Surveillance Observability</strong>
+                                    <span>CCTV, ML and MLOps</span>
+                                </div>
+
+                                <span class="project-arrow">&rsaquo;</span>
+
+                            </button>
+
+                        </div>
+
+                        <!-- Project details panel -->
+
+                        <section class="project-details"
+                                id="surveillance-project"
+                                hidden>
+
+                            <div class="project-header">
+
+                                <h2>Surveillance Observability</h2>
+
+                                <button class="project-close"
+                                        id="project-close"
+                                        aria-label="Close project"
+                                        onclick="closeProject()">
+                                    &times;
+                                </button>
+
+                            </div>
+
+                            <p class="project-description">
+                                A self-hosted MLOps platform that transforms existing
+                                CCTV infrastructure into an intelligent parking
+                                monitoring system. Using a custom-trained MobileNetV3
+                                model, it classifies vehicle occupancy in real time
+                                and exposes metrics through Prometheus and Grafana.
+
+                                The application is containerised with Docker and
+                                supported by automated CI/CD, health checks and
+                                rollback logic.
+                            </p>
+
+                            <div class="project-gallery">
+
+                                <a href="/static/images/grafana.png"
+                                target="_blank"
+                                rel="noopener">
+
+                                    <img src="/static/images/grafana.png"
+                                        alt="Surveillance Observability Grafana dashboard">
+
+                                </a>
+
+                                <a href="/static/images/architecture.png"
+                                target="_blank"
+                                rel="noopener">
+
+                                    <img src="/static/images/architecture.png"
+                                        alt="Surveillance Observability architecture">
+
+                                </a>
+
+                            </div>
+
+                            <div class="project-stack">
+
+                                <strong>Stack</strong>
+
+                                <span>
+                                    Python · PyTorch (MobileNetV3) · Docker ·
+                                    Prometheus · Grafana
+                                </span>
+
+                            </div>
+
+                            <div class="project-footer">
+
+                                <a class="project-github"
+                                href="https://github.com/ayaanahmadtech/surveillance-observability"
+                                target="_blank"
+                                rel="noopener">
+
+                                    <img src="https://skillicons.dev/icons?i=github"
+                                        alt="">
+
+                                    View on GitHub &nearr;
+
+                                </a>
+
+                                <span class="demo-pending">
+                                    Demo coming soon
+                                </span>
+
+                            </div>
+
+                        </section>
 
                     </div>
 
                 </div>
 
             </div>
+
 
             <!-- Certifications -->
 
@@ -514,6 +612,22 @@
 
         updateNavigation();
 
+    </script>
+        
+    <script>
+        const project = document.getElementById("surveillance-project");
+        const trigger = document.getElementById("surveillance-trigger");
+        const close = document.getElementById("project-close");
+
+        trigger.addEventListener("click", () => {
+            project.hidden = false;
+            trigger.setAttribute("aria-expanded", "true");
+        });
+
+        close.addEventListener("click", () => {
+            project.hidden = true;
+            trigger.setAttribute("aria-expanded", "false");
+        });
     </script>
 
 </body>
